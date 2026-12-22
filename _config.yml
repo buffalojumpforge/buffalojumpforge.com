@@ -1,0 +1,24 @@
+title: Buffalo Jump Forge
+description: Blacksmithing, bladesmithing, welding, fabrication and software in Three Forks, Montana.
+url: "https://buffalojumpforge.com"
+baseurl: ""
+lang: en
+timezone: America/Denver
+
+legal_name: Buffalo Jump Forge, LLC
+location: Three Forks, Montana
+email: info@buffalojumpforge.com
+# Business line only, never a personal number. Blank hides it. Example: "(406) 555-0100"
+phone: ""
+
+trades:
+  - Blacksmithing
+  - Bladesmithing
+  - Welding
+  - Fabrication
+  - Software
+
+sass:
+  style: compressed
+
+exclude: [README.md, Makefile, Gemfile, Gemfile.lock, vendor]
