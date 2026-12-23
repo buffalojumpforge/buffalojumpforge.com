@@ -1,5 +1,5 @@
 title: Buffalo Jump Forge
-description: Blacksmithing, bladesmithing, welding, fabrication and control systems in Three Forks, Montana.
+description: Blacksmithing, bladesmithing, control systems, fabrication and welding in Three Forks, Montana.
 url: "https://buffalojumpforge.com"
 baseurl: ""
 lang: en
@@ -14,9 +14,9 @@ phone: ""
 trades:
   - Blacksmithing
   - Bladesmithing
-  - Welding
-  - Fabrication
   - Control Systems
+  - Fabrication
+  - Welding
 
 sass:
   style: compressed
