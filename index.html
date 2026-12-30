@@ -3,7 +3,7 @@ layout: default
 ---
 <main>
   <img src="{{ '/assets/img/bison.svg' | relative_url }}" alt="">
-  <h1>{{ site.title }}</h1>
+  <h1><span class="vh">{{ site.title }}</span>{% include name-buffalo-jump.svg %}{% include name-forge.svg %}</h1>
   <ul>{% for t in site.trades %}<li>{{ t }}</li>{% endfor %}</ul>
   <p class="mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   {% if site.phone and site.phone != "" %}<p><a href="tel:{{ site.phone | remove: "(" | remove: ")" | remove: " " | remove: "-" }}">{{ site.phone }}</a></p>{% endif %}

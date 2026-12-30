@@ -9,4 +9,5 @@ contract work, drawings, registrations or technical data.
 
 Preview: `make install`, then `make serve`.
 
-Fonts are Rokkitt and Libre Franklin, both SIL Open Font License.
+The name is drawn as outlines of Malkie Slab (`_includes/name-*.svg`). Malkie Slab is a licensed font:
+its font files never go in this repo. Text is Libre Franklin, SIL Open Font License.
